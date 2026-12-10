@@ -3,7 +3,7 @@
  "package": "xlsx2csv",
  "version": "1.0.0",
  "title": "مكتبة xlsx2csv للغة APL",
- "description": "مكتبة xlsx2csv للغة APL. كلمات عربية للغة APL تلف حزمة xlsx2csv.",
+ "description": "تحويل جداول xlsx إلى ملفات CSV بأسماء عربية: الأوراق والفواصل.",
  "entry": "xlsx2csv_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
