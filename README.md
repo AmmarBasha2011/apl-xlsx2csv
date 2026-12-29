@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة xlsx2csv للغة APL
 
 مكتبة xlsx2csv للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `xlsx2csv`.
